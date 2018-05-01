@@ -1,0 +1,15 @@
+* Identify the critical metadata for the two curricula being aligned: 
+  * Year Level(s)
+  * Learning Area
+  * Strand (where shared between the two)
+  * Keywords (where available in both)
+  * Text (bag of words extraction for both, possibly with synonym engine)
+    * Differentiate between main text and ancillary text (e.g. elaborations)
+* Express curricula in machine readable format
+  * We'll stick to CSV for now
+  * If we can get RDF encodings for both, good, but we'll want that translated into tuples out of RDF/XML
+* Create learning corpus
+* Feed into machine learning engine
+* See what happens
+
+Items may in principle be incommensurable: The Australian Curriculum has content descriptions, the NSW Syllabus has Outcomes, they are not meant to be the same thing at all. In principle. In practice, we need a mapping, and the mappings are only ever going to generate recommendations; something is much better than nothing.
